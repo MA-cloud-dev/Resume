@@ -1,0 +1,179 @@
+.about-grid {
+  display: grid;
+  grid-template-columns: 0.88fr 1.12fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.about-card {
+  height: 100%;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+
+.about-card .ant-card-body {
+  padding: 30px;
+}
+
+.about-card-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.about-card-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+  background: var(--color-blue-soft);
+  border: 1.5px solid var(--color-border);
+  color: var(--color-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+.about-card-title {
+  font-size: 18px;
+  font-weight: 900;
+  color: var(--color-ink);
+  margin: 0;
+}
+
+.about-edu-school {
+  font-size: 22px;
+  font-weight: 900;
+  color: var(--color-ink);
+  margin-bottom: 6px;
+}
+
+.about-edu-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  color: var(--color-ink-soft);
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.about-dot {
+  color: var(--color-muted);
+}
+
+.about-edu-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.about-edu-period {
+  font-size: 14px;
+  color: var(--color-muted);
+  font-family: var(--font-mono);
+  font-weight: 700;
+}
+
+.about-gpa-tag,
+.about-honor-tag {
+  padding: 4px 13px;
+  font-size: 13px;
+  font-weight: 800;
+  background: var(--color-green-soft);
+  border-color: var(--color-border);
+  color: var(--color-ink);
+}
+
+.about-honors {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.about-position {
+  font-size: 16px;
+  font-weight: 900;
+  color: var(--color-ink);
+  padding: 12px 16px;
+  background: var(--color-paper-warm);
+  border: 1.5px dashed var(--color-border);
+  border-radius: 14px;
+}
+
+.about-eval-title {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 5px 16px;
+  border: 1.5px solid var(--color-border);
+  border-radius: 999px;
+  background: var(--color-paper-light);
+  font-size: 16px;
+  font-weight: 900;
+  color: var(--color-ink);
+  margin-bottom: 20px;
+}
+
+.about-eval-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.about-eval-card {
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+.about-eval-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  background: #fffefa !important;
+}
+
+.about-eval-card .ant-card-body {
+  padding: 24px 26px;
+}
+
+.about-eval-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.about-eval-check {
+  font-size: 20px;
+  color: var(--color-blue);
+}
+
+.about-eval-name {
+  font-size: 17px;
+  font-weight: 900;
+  color: var(--color-ink);
+  margin: 0;
+}
+
+.about-eval-content {
+  font-size: 15px;
+  color: var(--color-ink-soft);
+  line-height: 1.85;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .about-card .ant-card-body,
+  .about-eval-card .ant-card-body {
+    padding: 22px 20px;
+  }
+}

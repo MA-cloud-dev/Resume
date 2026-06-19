@@ -1,0 +1,132 @@
+.contact-cta {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 50px;
+  padding: 38px 32px;
+  background: var(--color-paper-light);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  position: relative;
+}
+
+.contact-cta::before {
+  content: '';
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  width: 13px;
+  height: 13px;
+  background: var(--color-blue);
+  border: 1.5px solid var(--color-border);
+  border-radius: 50%;
+}
+
+.contact-cta-title {
+  font-size: 27px;
+  font-weight: 900;
+  color: var(--color-ink);
+  margin-bottom: 14px;
+}
+
+.contact-cta-text {
+  font-size: 15px;
+  color: var(--color-ink-soft);
+  line-height: 1.85;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  max-width: 940px;
+  margin: 0 auto;
+}
+
+.contact-card {
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+  text-align: center;
+}
+
+.contact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+  background: #fffefa !important;
+}
+
+.contact-card .ant-card-body {
+  padding: 30px 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.contact-link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-ink);
+  width: 100%;
+}
+
+.contact-link:hover {
+  color: var(--color-ink);
+}
+
+.contact-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 18px;
+  background: var(--color-blue-soft);
+  border: 1.5px solid var(--color-border);
+  color: var(--color-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  transition: all 0.25s ease;
+}
+
+.contact-card:hover .contact-icon {
+  background: var(--color-green);
+  color: var(--color-ink);
+  transform: rotate(-3deg) scale(1.04);
+}
+
+.contact-label {
+  font-size: 14px;
+  color: var(--color-muted);
+  font-weight: 800;
+}
+
+.contact-value {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--color-ink);
+  word-break: break-all;
+}
+
+.contact-btn {
+  border-radius: 999px;
+  font-weight: 900;
+}
+
+@media (max-width: 768px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+  }
+
+  .contact-cta {
+    padding: 32px 20px;
+    margin-bottom: 38px;
+  }
+
+  .contact-cta-title {
+    font-size: 23px;
+  }
+}

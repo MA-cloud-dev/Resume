@@ -1,0 +1,117 @@
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.skill-card {
+  height: 100%;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.skill-card::before {
+  content: '';
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 12px;
+  height: 12px;
+  background: var(--color-green);
+  border: 1.5px solid var(--color-border);
+  transform: rotate(8deg);
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+  background: #fffefa !important;
+}
+
+.skill-card .ant-card-body {
+  padding: 28px;
+}
+
+.skill-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.skill-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 16px;
+  border: 1.5px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 23px;
+}
+
+.skill-index {
+  font-size: 28px;
+  font-weight: 900;
+  color: rgba(52, 52, 52, 0.24);
+  font-family: var(--font-mono);
+}
+
+.skill-title {
+  font-size: 19px;
+  font-weight: 900;
+  color: var(--color-ink);
+  margin-bottom: 10px;
+}
+
+.skill-desc {
+  font-size: 14px;
+  color: var(--color-ink-soft);
+  line-height: 1.75;
+  margin-bottom: 18px;
+  min-height: 76px;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill-tag {
+  padding: 3px 11px;
+  font-size: 12px;
+  font-weight: 800;
+  background: var(--color-paper-warm);
+  color: var(--color-ink-soft);
+  transition: all 0.2s ease;
+}
+
+.skill-tag:hover {
+  background: var(--color-green-soft);
+  color: var(--color-ink);
+  border-color: var(--color-border);
+}
+
+@media (max-width: 1024px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skill-desc {
+    min-height: auto;
+  }
+
+  .skill-card .ant-card-body {
+    padding: 24px 20px;
+  }
+}
